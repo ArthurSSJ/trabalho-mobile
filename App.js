@@ -85,7 +85,7 @@ export default function App() {
                 // Reutilizando o componente Header da Fase 1
                 header: () => <Header titulo="Pegue os Logos!" />,
                 tabBarIcon: ({ color }) => (
-                  <Text style={{ color, fontSize: 20 }}>🎮</Text>npm 
+                  <Text style={{ color, fontSize: 20 }}>🎮</Text>
                 )
               }}
             />
